@@ -49,6 +49,8 @@ run('node','-e',js,json.dumps(J))
 F=sorted(str(p.relative_to(W))for p in W.rglob('*')if p.is_file()and p.name not in('index.html','LICENSE'))
 ver=hashlib.sha256(b''.join((W/f).read_bytes()for f in F+['index.html'])).hexdigest()[:10]
 (W/'sw.js').write_text((R/'src/sw.js').read_text().replace('__VER__',ver).replace('__FILES__',json.dumps(['./']+F)))
+# bản GitHub Pages phục vụ
+shutil.rmtree(R/'docs',ignore_errors=True);shutil.copytree(W,R/'docs');(R/'docs/.nojekyll').touch()
 # APK
 A=B/'assets/www';shutil.copytree(W,A)
 for f in('sw.js','manifest.webmanifest'):(A/f).unlink()
