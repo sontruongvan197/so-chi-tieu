@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
-<title>Sổ chi tiêu</title>
+<title>CTON</title>
 <meta name="claude:search" content="A Vietnamese personal expense tracker for phones. A person taps coloured banknotes to enter spending or income in đồng, picks a category, sets monthly budgets, and sees daily spending columns, category bars and a searchable ledger. Teal banknote-style header on a plain ground. Also: quản lý chi tiêu, sổ thu chi, budget app, money tracker.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#16131a);--ink:light-dark(#2a1518,#f6eeec);--soft:light-dark(#6d5a5c,#b9a9ab);--line:light-dark(#e6dcdb,#3b3138);--fill:light-dark(#f5f0ef,#262029);--teal:light-dark(#1f6b51,#5dba97);--rose:light-dark(#b3261e,#ff8d7e);--mut:light-dark(#93bba9,#38695a);--sheet:light-dark(#fff,#1e1a23);--wall:#97302a;--gold:#f3c04b}
+:root{color-scheme:light dark;--wall:#97302a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -20,19 +20,17 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 /* hero */
 header{color:#fff}
 header :focus-visible{outline-color:#fff}
-.sky{background:linear-gradient(#17305a,#46669a 52%,#e2b0a3 88%,#f3c9ac);position:relative;padding-top:12px;overflow:hidden}
+.sky{position:relative;padding-top:12px;overflow:hidden}
 .sky .w{position:relative;z-index:1}
-.art{display:block;width:100%;max-width:560px;margin:2px auto 0}
-.wall{background:var(--wall) url("__BRICK__");position:relative;padding-block:14px 20px}
-.wall::before,footer::before{content:"";position:absolute;inset:-25px 0 auto;height:26px;background:url("__MERLON__") center/30px 26px repeat-x;z-index:2}
-footer{background:var(--wall) url("__BRICK__");height:112px;margin-top:64px;position:relative}
+.ph{background:center/cover no-repeat}
+.wall{position:relative;padding-block:14px 20px}
 .top{display:flex;align-items:center;gap:4px}
 .top h1{font-size:21px;flex:1}
 .top claude-share{--claude-color:#fff;--claude-background:transparent}
 .ib{width:44px;padding:0;display:grid;place-items:center}
 .mon{display:flex;align-items:center;margin-left:-12px}
 .mon b{font-weight:600;min-width:8.2em;text-align:center}
-#spent{font-size:clamp(34px,10.4vw,60px);line-height:1.15;text-shadow:0 1px 10px #17305a80}
+#spent{font-size:clamp(34px,10.4vw,60px);line-height:1.15}
 .sub{color:#fff;font-size:15px}
 .bar{height:10px;border-radius:5px;background:#ffffff2e;position:relative;margin:12px 0 8px}
 .bar i{display:block;height:100%;border-radius:5px;background:#ffb7cd}
@@ -60,7 +58,7 @@ footer{background:var(--wall) url("__BRICK__");height:112px;margin-top:64px;posi
 #gl h3{font-size:16px;margin:10px 0 8px}#gl .add{color:var(--teal);font-weight:600;padding:0 8px;margin-left:-8px}
 .cs button{padding:9px 2px 7px;font-size:13px;line-height:1.25;display:grid;gap:4px;place-items:center;align-content:start;border:1.5px dashed var(--soft)}
 /* body */
-main{display:grid;gap:34px;padding-top:26px}
+main{display:grid;gap:34px;padding-block:26px 110px}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;min-height:44px}
 .hd button{white-space:nowrap;flex:none;color:var(--teal);font-weight:600;padding-inline:8px;margin-right:-8px}
 .tx:hover{background:var(--fill)}
@@ -77,7 +75,7 @@ small{font-size:13px;color:var(--soft)}.over small{color:var(--rose);font-weight
 .tx span b{display:block;font-weight:500;overflow-wrap:anywhere;line-height:1.35}
 .in{color:var(--teal);font-weight:700}
 .mt{padding:26px 0;color:var(--soft);max-width:34em}.mt b{color:var(--ink);display:block;font-size:18px}
-#add{position:fixed;z-index:3;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;translate:-50%;background:var(--gold);color:#3a1216;font-weight:700;height:56px;border-radius:28px;padding:0 26px 0 20px;display:flex;align-items:center;gap:8px;box-shadow:0 6px 18px #0005;white-space:nowrap}
+#add{position:fixed;z-index:3;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;translate:-50%;background:var(--gold);color:var(--on);font-weight:700;height:56px;border-radius:28px;padding:0 26px 0 20px;display:flex;align-items:center;gap:8px;box-shadow:0 6px 18px #0005;white-space:nowrap}
 #add:disabled{background:#6b7c81;box-shadow:none}
 #toast{position:fixed;z-index:4;bottom:88px;left:50%;translate:-50%;background:#2a1518;color:#fff;border-radius:12px;padding:4px 6px 4px 16px;display:flex;align-items:center;gap:6px;width:max-content;max-width:calc(100vw - 32px);min-height:48px;font-size:15px;border:1px solid #ffffff2e}
 #toast button{color:var(--gold);font-weight:600;flex:none}
@@ -90,7 +88,7 @@ dialog form{padding:12px 16px calc(16px + env(safe-area-inset-bottom,0px));displ
 .seg label,.cs label{position:relative;cursor:pointer;display:grid;place-items:center;border-radius:10px}
 .seg label{min-height:44px;font-weight:600}
 input[type=radio]{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}
-.seg label:has(:checked){background:var(--teal);color:light-dark(#fff,#0b2a1f)}
+.seg label:has(:checked){background:var(--teal);color:light-dark(#fff,#1a120c)}
 label:has(input[type=radio]:focus-visible){outline:3px solid var(--rose);outline-offset:1px}
 .am{display:flex;align-items:center;border-bottom:2px solid var(--teal)}
 #amt{border:0;background:none;width:100%;font-size:38px;font-weight:700;padding:2px 0;outline:0;height:58px;font-variant-numeric:tabular-nums}
@@ -102,7 +100,7 @@ label:has(input[type=radio]:focus-visible){outline:3px solid var(--rose);outline
 .notes button:active{scale:.96}
 .cs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .cs label{padding:9px 2px 7px;gap:4px;font-size:13px;text-align:center;background:var(--fill);line-height:1.25;align-content:start}
-.cs label:has(:checked){background:var(--teal);color:light-dark(#fff,#0b2a1f);font-weight:600}
+.cs label:has(:checked){background:var(--teal);color:light-dark(#fff,#1a120c);font-weight:600}
 .f{display:grid;gap:4px;font-size:14px;color:var(--soft)}
 .f input{height:48px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:0 12px;font-size:16px;width:100%}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,10.2em);gap:10px}
@@ -110,14 +108,15 @@ label:has(input[type=radio]:focus-visible){outline:3px solid var(--rose);outline
 .del{color:var(--rose);font-weight:600}
 .err{color:var(--rose);font-size:14px;font-weight:500}
 .bl{display:grid;grid-template-columns:minmax(0,1fr) 11em;align-items:center;gap:10px}.bl input{text-align:right;height:46px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 12px;font-size:16px;width:100%}
-@media(min-width:680px){.sky{min-height:290px}.art{position:absolute;right:max(3vw,calc(50vw - 560px));bottom:0;width:52%;margin:0}#cats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px}main{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px}dialog{margin:auto;border-radius:20px}}
 @media(prefers-reduced-motion:no-preference){dialog[open]{animation:up .2s ease-out}@keyframes up{from{transform:translateY(40px);opacity:.4}}}
+/*THEME*/
+@media(min-width:680px){.sky{min-height:380px}.sky .ph{position:absolute;inset:0 0 0 auto;width:62%;height:auto;aspect-ratio:auto;margin:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}.mon{margin-top:0}#cats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px}main{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px}dialog{margin:auto;border-radius:20px}}
 </style></head><body>
 <header><div class="sky"><div class="w">
- <div class="top"><h1>Sổ chi tiêu</h1><button id="csv" hidden>Xuất CSV</button><claude-share></claude-share></div>
+ <div class="top"><h1>CTON</h1><button id="csv" hidden>Xuất CSV</button><claude-share></claude-share></div>
   <div class="mon"><button class="ib" id="prev" aria-label="Tháng trước"><svg class="i" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><b id="mname"></b><button class="ib" id="next" aria-label="Tháng sau"><svg class="i" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
   <p class="sub">Đã chi trong tháng</p><p id="spent" class="num">…</p>
-</div>__ART__</div>
+</div><div class="ph" role="img" aria-label="__ALT__"></div></div>
 <div class="wall"><div class="w"><div class="gh"><b>Chi theo nhóm</b><button id="edg" class="lnk" disabled>Thêm, sửa nhóm</button></div><div id="cats"></div></div></div></header>
 <div id="warn" hidden><div class="w" role="status"></div></div>
 <main class="w">
@@ -128,7 +127,7 @@ label:has(input[type=radio]:focus-visible){outline:3px solid var(--rose);outline
  </div>
  <section><div class="hd"><h2>Giao dịch</h2><small id="cnt"></small></div>
  <input id="q" type="search" placeholder="Tìm trong tháng này" aria-label="Tìm giao dịch trong tháng" autocomplete="off"><div id="fil"></div><div id="list"></div></section>
-</main><footer></footer>
+</main>
 <button id="add" disabled><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Ghi khoản mới</button>
 <div id="toast" role="status" hidden><span></span><button></button></div>
 

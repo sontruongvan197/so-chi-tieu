@@ -1,0 +1,11 @@
+:root{--bg:light-dark(#f4f9fb,#0b1b24);--ink:light-dark(#0a2a3a,#eaf5f9);--soft:light-dark(#4d6b78,#9dbbc7);--line:light-dark(#d3e3ea,#22404e);--fill:light-dark(#e5f0f4,#16303c);--teal:light-dark(#0e6a8c,#5cc3e6);--rose:light-dark(#c2331b,#ff907a);--mut:light-dark(#8fc4d8,#2f6379);--sheet:light-dark(#fff,#102630);--gold:#d5432a;--on:#fff}
+header{background:#35a3cd;color:#06283a}header :focus-visible{outline-color:#06283a}
+.sub,#spent{color:#06283a;text-shadow:none}
+h1,h2,#spent{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}h2{font-size:21px}
+.ph{aspect-ratio:1.06;margin-top:-34px;background-image:url(img/hero.jpg);-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
+.sky{padding-bottom:0}
+.wall{margin-top:-34px;border-radius:26px 26px 0 0;background:var(--bg);color:var(--ink);padding-block:16px 4px}
+.wall .lnk{color:var(--teal);text-decoration:none;font-weight:600}
+#cats em,#cats .mt{color:var(--soft)}#cats .t{background:var(--fill)}#cats .t i{background:#d5432a}#cats [aria-pressed=true] .t i{background:var(--teal)}#cats .cat:hover,#cats .cat[aria-pressed=true]{background:var(--fill)}
+.go{background:#d5432a}
+#add{background:#c93a22}
