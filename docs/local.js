@@ -32,7 +32,7 @@ function parse(text){
 }
 window.Kho={
  async backup(){const A=await all(),d=new Date(),p=n=>String(n).padStart(2,'0'),tx=A.filter(([k])=>k.startsWith(TX)).map(([k,v])=>({id:k.slice(TX.length),...v}));
-  await save({filename:`so-chi-tieu-${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}.json`,data:JSON.stringify({app:'so-chi-tieu',v:1,settings:A.find(([k])=>k===SET)?.[1]||{},tx})});
+  await save({filename:`cton-${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}.json`,data:JSON.stringify({app:'so-chi-tieu',v:1,settings:A.find(([k])=>k===SET)?.[1]||{},tx})});
   try{localStorage.saoluu=d.toLocaleDateString('vi-VN')}catch{}return tx.length},
  // Nhập là gộp: khoản trùng mã được ghi đè, khoản khác trên máy giữ nguyên.
  async restore(file){const p=parse(await file.text());if(!p.tx.length)throw 0;

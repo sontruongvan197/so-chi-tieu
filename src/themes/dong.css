@@ -2,7 +2,7 @@
 header{background:#35a3cd;color:#06283a}header :focus-visible{outline-color:#06283a}
 .sub,#spent{color:#06283a;text-shadow:none}
 h1,h2,#spent{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}h2{font-size:21px}
-.ph{aspect-ratio:1.06;margin-top:-34px;background-image:url(img/hero.jpg);-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
+.ph{aspect-ratio:1.06;margin-top:-34px;background-image:url(img/dong.jpg);-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
 .sky{padding-bottom:0}
 .wall{margin-top:-34px;border-radius:26px 26px 0 0;background:var(--bg);color:var(--ink);padding-block:16px 4px}
 .wall .lnk{color:var(--teal);text-decoration:none;font-weight:600}

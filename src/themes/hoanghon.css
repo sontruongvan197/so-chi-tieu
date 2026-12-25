@@ -1,7 +1,7 @@
 :root{--bg:light-dark(#fff,#1a0f0d);--ink:light-dark(#30120c,#fbeee8);--soft:light-dark(#77584f,#c3a59b);--line:light-dark(#ecdcd5,#43291f);--fill:light-dark(#f8eee9,#2c1a15);--teal:light-dark(#a92c10,#ff9466);--rose:light-dark(#8a1230,#ff86a0);--mut:light-dark(#e3ac93,#7d4330);--sheet:light-dark(#fff,#241511);--gold:#ffc83d;--on:#3a1206}
 header{background:#9c260d}
 .sky{padding-top:12px}
-.sky .ph{position:absolute;inset:0 0 auto;height:min(92vw,400px);background-image:linear-gradient(#2a0f0a99,transparent 34%),url(img/hero.jpg);background-position:center,30% 0;-webkit-mask-image:linear-gradient(#000 66%,transparent);mask-image:linear-gradient(#000 66%,transparent)}
+.sky .ph{position:absolute;inset:0 0 auto;height:min(92vw,400px);background-image:linear-gradient(#2a0f0a99,transparent 34%),url(img/hoanghon.jpg);background-position:center,30% 0;-webkit-mask-image:linear-gradient(#000 66%,transparent);mask-image:linear-gradient(#000 66%,transparent)}
 .mon{margin-top:min(62vw,270px);text-shadow:0 1px 8px #4a0f04}
 .sub{text-shadow:0 1px 8px #4a0f04}
 .wall{background:linear-gradient(#9c260d,#821c0a);padding-block:10px 22px}

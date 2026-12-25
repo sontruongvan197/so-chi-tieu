@@ -1,7 +1,7 @@
 :root{--bg:#070b1c;--ink:#f3f1ea;--soft:#a5abc4;--line:#232a45;--fill:#161c35;--teal:#ffb84d;--rose:#ff8a73;--mut:#6b5a45;--sheet:#101630;--gold:#ffb84d;--on:#1d1204}
 body{background:#070b1c}
 header{background:#050a22}
-.ph{aspect-ratio:1.32;margin-top:-26px;background-image:url(img/hero.jpg);-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 70%,transparent)}
+.ph{aspect-ratio:1.32;margin-top:-26px;background-image:url(img/dem.jpg);-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 70%,transparent)}
 .wall{margin-top:-52px;padding-bottom:26px;background:linear-gradient(transparent,#070b1c 70px)}
 #cats .t{background:#ffffff1f}#cats .t i{background:linear-gradient(90deg,#c9691c,#ffc566)}
 .go{background:#ffb84d;color:#1d1204}

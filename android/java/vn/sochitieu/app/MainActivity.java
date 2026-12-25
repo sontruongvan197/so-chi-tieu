@@ -62,7 +62,7 @@ public class MainActivity extends Activity {
 
     static String mime(String p) {
         return p.endsWith(".html") ? "text/html" : p.endsWith(".js") ? "text/javascript"
-            : p.endsWith(".woff2") ? "font/woff2" : p.endsWith(".png") ? "image/png" : "application/octet-stream";
+            : p.endsWith(".woff2") ? "font/woff2" : p.endsWith(".png") ? "image/png" : p.endsWith(".jpg") ? "image/jpeg" : "application/octet-stream";
     }
 
     class Bridge {
