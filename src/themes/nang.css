@@ -1,0 +1,10 @@
+:root{--bg:light-dark(#fffdf9,#10192a);--ink:light-dark(#13294a,#eef4fc);--soft:light-dark(#53657f,#a6b8d1);--line:light-dark(#dbe5f1,#273850);--fill:light-dark(#eaf2fb,#1a2840);--teal:light-dark(#1763b8,#7dbcff);--rose:light-dark(#b8241a,#ff9485);--mut:light-dark(#9cc4ee,#345a88);--sheet:light-dark(#fff,#15213a);--gold:#ffc52e;--on:#2a1a00}
+header{background:#1a6bcc}
+#spent{font-size:clamp(30px,8.7vw,44px)}
+.ph{aspect-ratio:3/4;margin-top:-66px;background-image:url(img/nang.jpg);background-position:50% 50%;-webkit-mask-image:linear-gradient(transparent,#000 11%);mask-image:linear-gradient(transparent,#000 11%)}
+.sky{padding-bottom:0}.sky .w{position:relative;z-index:1}
+.wall{margin-top:-26px;border-radius:26px 26px 0 0;background:var(--bg);color:var(--ink);padding-block:16px 4px}
+.wall .lnk{color:var(--teal);text-decoration:none;font-weight:600}
+#cats em,#cats .mt{color:var(--soft)}#cats .t{background:var(--fill)}#cats .t i{background:linear-gradient(90deg,#d4401f,#f5a01c)}#cats [aria-pressed=true] .t i{background:var(--teal)}#cats .cat:hover,#cats .cat[aria-pressed=true]{background:var(--fill)}
+.go{background:#c93a1c}
+@media(min-width:680px){header .sky{min-height:600px}header .sky .ph{top:52px;width:min(46%,420px);right:max(0px,calc(50vw - 560px));-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);mask-image:linear-gradient(90deg,transparent,#000 14%)}}
